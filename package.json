@@ -1,0 +1,11 @@
+{
+  "name": "nova-ai",
+  "version": "1.0.0",
+  "description": "Nova AI — Personal AI Assistant Frontend",
+  "scripts": {
+    "test": "node --test tests/frontend.test.js"
+  },
+  "keywords": ["ai", "assistant", "frontend"],
+  "author": "",
+  "license": "ISC"
+}
